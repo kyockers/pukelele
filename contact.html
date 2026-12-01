@@ -1,0 +1,84 @@
+<!doctype html>
+<html>
+<head>
+	
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<title>contact pukelele!</title>
+
+	<link href="css/pukelele_styles.css" rel="stylesheet" type="text/css">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Barrio&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+	
+</head>
+
+	
+<body>
+
+<nav class="top-nav">
+	<ul>
+<!--	<li><a href="contactpage.html">contact</a></li>-->
+		<li><a href="about.html">about</a></li>
+		<li><a href="shows.html">shows</a></li>
+		<li><a href="listen.html">listen</a></li>
+		<li><a href="home.html">home</a></li>
+   </ul>
+</nav>
+
+<div class="row">
+	
+	<div class="column left">
+		<div class="arrow-textbox">
+			<h2 id="contact-header">contact us!</h2>
+			<span class="arrow-point"></span>
+		</div>
+		<br>
+		<div>
+			<img src="images/logo/logo-polaroid.png" width= "100%" height = "auto" alt="band logo" class="sitelogo"/>
+		</div>
+	</div>
+
+	
+	<div class="column right">
+		<div class="headline-space">
+		</div>
+		
+		<div class="container">
+			<form action="mailto:ky86023@email.vccs.edu" method="post">			
+<!-- 			<label for="name"><h2>first name</h2></label> -->
+				<input type="text" id="name" name="name" placeholder="name">			
+<!-- 			<label for="email">last name</label> -->
+				<input type="email" id="email" name="email" placeholder="email">
+					<label for="question">how did you hear about us?</label>
+						<select id="question" name="question">
+							<option value="friend">from a friend</option>
+							<option value="show">at a show</option>
+							<option value="websearch">online</option>
+							<option value="chance">i just got lucky!</option>
+						</select>	
+<!-- <label for="fanmail">drop us a line!</label>-->
+				<textarea id="fanmail" name="fanmail" placeholder="drop us a line!" style="height:100px"></textarea>	
+				<input type="submit" value="Submit" >
+			</form>
+		</div>
+	</div>
+	
+</div>
+
+<footer align="right" class="footer-box">
+	<a href="https://soundcloud.com/icekittens?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing" target="_blank">
+		<img src="images/links/soundcloud.png" class="footerimglinks" alt="soundcloud">
+	</a>
+	<a href="https://www.instagram.com/pukeleledc/?utm_source=ig_embed&amp;utm_campaign=loading" target="_blank">
+		<img src="images/links/Instagram.svg" class="footerimglinks" alt="instagram">
+	</a>
+	<a href="http://www.bandcamp.com" target="_blank">
+		<img src="images/links/bandcamp-bw.png" class="footerimglinks" alt="bandcamp">
+	</a>
+<!--		<a href="http://www.spotify.com" target="_blank"><img src="images/spotify.svg" class="footerimglinks" alt="spotify"></a>-->
+</footer>
+</body>
+</html>
